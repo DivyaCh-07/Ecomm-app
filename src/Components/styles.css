@@ -1,0 +1,121 @@
+body{
+    margin:0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: aliceblue;
+    min-height: 100vh;
+}
+
+header{
+    background-color:black;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-sizing: border-box;
+font-weight: bold;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0px 20px;
+    font-size: 20px;
+    color: white;
+}
+#use-display{
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    font-weight: bold;
+}
+footer{
+    background-color: black;
+    color: azure;
+   text-align: center;
+   padding: 5px;
+   position: fixed;
+   width: 100%;
+   bottom: 0;
+}
+.content {
+  text-align: center;
+  padding-top: 140px;
+  padding-bottom: 50px;
+  background: linear-gradient(to right, #ff8a00, #e52e71);
+  color: white;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  background-color: white;
+  color: #e52e71;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.highlights {
+  background: rgb(246, 206, 5);
+  padding: 30px;
+  margin: 60px auto;
+  width: 80%;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.highlights h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.highlights ul {
+  list-style: none;
+}
+
+.highlights ul li {
+  font-size: 18px;
+  padding: 8px 0;
+}
+
+
+
+
+
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 120px;
+  gap: 20px;
+}
+
+.product {
+  background: violet;
+  border-radius: 10px;
+  padding: 15px;
+  width: 200px;
+  text-align: center;
+}
+
+
+
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+button{
+  background-color:gold;
+  border: none;
+  color: black;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
